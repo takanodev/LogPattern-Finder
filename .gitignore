@@ -1,0 +1,14 @@
+dist
+AGENTS.md
+__pycache__
+.pytest_cache
+*.pyc
+build
+.DS_Store
+venv
+*.log
+env/
+coverage.xml
+site/
+.mypy_cache
+.venv
